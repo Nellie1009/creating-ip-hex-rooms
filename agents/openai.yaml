@@ -1,0 +1,5 @@
+interface:
+  display_name: "IP 六边形房间"
+  short_description: "将 IP 转成分层落地、双墙装饰的固定 2.5D 六边形房间"
+  brand_color: "#89B7A1"
+  default_prompt: "使用 $creating-ip-hex-rooms 把这张 IP 图片转成中等丰富度的固定 2.5D 六边形房间：主体突出、左右墙有 IP 装饰、家具分别落地且严格沿 A/B 轴。"

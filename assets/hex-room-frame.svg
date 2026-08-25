@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Fixed IP hex room frame</title>
+  <desc id="desc">Point-up hexagon divided into two rear walls and one isometric floor.</desc>
+  <g fill="none" stroke="#1F2933" stroke-width="6" stroke-linejoin="round">
+    <path d="M512 61 L922 276 L922 748 L512 963 L102 748 L102 276 Z"/>
+    <path d="M512 61 L512 430"/>
+    <path d="M512 430 L922 748"/>
+    <path d="M512 430 L102 748"/>
+  </g>
+  <path d="M512 61 L102 276 L102 748 L512 430 Z" fill="#B8DDC8" fill-opacity="0.18"/>
+  <path d="M512 61 L922 276 L922 748 L512 430 Z" fill="#8FC5B2" fill-opacity="0.18"/>
+  <path d="M512 430 L922 748 L512 963 L102 748 Z" fill="#F5DDA7" fill-opacity="0.22"/>
+</svg>
